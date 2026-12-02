@@ -1,6 +1,9 @@
 # Patchyard
 
-Small, useful open-source tools, built in the open.
+No one should have to pay for software. Patchyard builds small, useful open-source tools to
+replace the ones teams pay for every month, built in the open.
+
+**Website: [patchyard.github.io](https://patchyard.github.io/)**
 
 ## Projects
 
@@ -18,7 +21,7 @@ Testimonials on your own terms. Send customers a link; they write a few lines or
 video in the browser. You approve the ones you like, and a 15 KB widget shows them on any website.
 A self-hosted alternative to Senja and Testimonial.to: one container and Postgres. Apache-2.0.
 
-[Self-hosting guide](https://github.com/patchyard/kindwall/blob/main/docs/self-hosting.md) · [Changelog](https://github.com/patchyard/kindwall/blob/main/CHANGELOG.md) · [Releases](https://github.com/patchyard/kindwall/releases)
+[Website](https://patchyard.github.io/kindwall/) · [Free hosted server](https://patchyard.github.io/kindwall/hosted/) · [Self-hosting guide](https://github.com/patchyard/kindwall/blob/main/docs/self-hosting.md) · [Changelog](https://github.com/patchyard/kindwall/blob/main/CHANGELOG.md) · [Releases](https://github.com/patchyard/kindwall/releases)
 
 ## How we work
 
